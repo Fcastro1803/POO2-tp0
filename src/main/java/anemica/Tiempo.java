@@ -6,6 +6,7 @@ public class Tiempo {
     private LocalDateTime fechaHora;
 
     public LocalDateTime getFechaHora() {
+
         return fechaHora;
     }
 
